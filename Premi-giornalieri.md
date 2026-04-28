@@ -1,3 +1,16 @@
+## Indice
+
+<pre>
+📁 Myvanilla Wiki 
+├── <a href="Città">🏙️ Città</a>
+│    └── <a href="Costituzione">📄 Costituzione delle Città</a>
+├── <a href="Guida-Tecnica-del-Server">⚙️ Guida tecnica server</a> 
+├── <a href="Premi-Giornalieri">🎁 Premi giornalieri</a> &lt;-- sei qui
+└── <a href="Ruoli">🎖️ Ruoli</a>
+</pre>
+
+---
+
 <html><head></head><body><h1>🎁 Guida ai Premi Giornalieri</h1>
 <p>Dalla versione <strong>1.21.4</strong> sono stati introdotti i <strong>premi giornalieri</strong>, accessibili con il comando <code>/claimrewards</code>.</p>
 <p>I premi si basano sulla propria <strong>serie di login consecutivi</strong> e si ripetono in un ciclo di 30 giorni.</p>
