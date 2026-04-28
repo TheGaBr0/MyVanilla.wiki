@@ -1,3 +1,16 @@
+## Indice
+
+<pre>
+📁 Myvanilla Wiki 
+├── <a href="Città">🏙️ Città</a>
+│    └── <a href="Costituzione">📄 Costituzione delle Città</a>
+├── <a href="Guida-Tecnica-del-Server">⚙️ Guida tecnica server</a> 
+├── <a href="Premi-Giornalieri">🎁 Premi giornalieri</a> 
+└── <a href="Ruoli">🎖️ Ruoli</a> &lt;-- sei qui
+</pre>
+
+---
+
 # 🎮 Ruoli su Myvanilla
  
 Man mano che i giocatori trascorrono tempo sul server, il loro **tempo di gioco accumulato** aumenta.
