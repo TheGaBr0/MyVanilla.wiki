@@ -1,1 +1,67 @@
-Welcome to the MyVanilla wiki!
+# 🎮 Ruoli su Myvanilla
+ 
+Man mano che i giocatori trascorrono tempo sul server, il loro **tempo di gioco accumulato** aumenta.
+Il server monitora automaticamente questo tempo e, una volta raggiunta una certa soglia, **promuove il giocatore a un grado superiore**, sbloccando nuovi vantaggi e privilegi.
+ 
+> ⏱️ Il controllo per una promozione avviene ogni **15 minuti**: nel caso peggiore, questo è il tempo massimo di attesa una volta raggiunta la soglia.
+ 
+Per controllare il proprio tempo di gioco in game: `/playtime`
+ 
+---
+ 
+## ❖ | Membro — *5 giorni di gioco*
+ 
+- Possibilità di scrivere nella `chat-server`
+- Accesso al comando `/pp` per applicare particelle alle frecce:
+  - `flame` oppure `cherry leaves`
+  - È possibile applicare **1 sola particella** alla volta
+- Accesso alle **missioni di livello 6 e superiore**
+- Visione facilitata dell'ultimo accesso di un giocatore con `/ptstats <nickname>`
+---
+ 
+## ✦ | Membro+ — *15 giorni di gioco*
+ 
+Include tutti i vantaggi del **Membro**, più:
+ 
+- Nuove particelle applicabili anche ai **piedi**: `Wax on`, `Wax off`, `soul`
+  - È possibile applicare **2 particelle** alla volta
+- Ordinamento dell'inventario con `SHIFT + TASTO DESTRO` su uno spazio vuoto
+- Blocchi di claim guadagnati all'ora aumentati a **100** *(default: 80)*
+- Possibilità di avviare **2 missioni in contemporanea** invece di 1
+---
+ 
+## ✹ | Veterano — *40 giorni di gioco*
+ 
+Include tutti i vantaggi del **Membro+**, più:
+ 
+- Nuove particelle applicabili anche alla **spada**: `totem of undying`, `raid_omen`
+  - È possibile applicare **3 particelle** alla volta
+- Ordinamento degli inventari di **casse** (enderchest, shulker, ecc.) con `SHIFT + TASTO DESTRO` su uno spazio vuoto
+- Blocchi di claim guadagnati all'ora aumentati a **120**
+- **Riscatto automatico** dei premi giornalieri *(senza bisogno di `/claimrewards`)*
+---
+ 
+## 🔵 Cercatore — *Ruolo speciale*
+ 
+Chi trova **tutte le meraviglie** posizionate nel mondo normale diventa **Cercatore**.
+ 
+- Contraddistinto da un **triangolo color ciano** in TAB
+- Accesso a una **doppia enderchest**
+---
+ 
+## ⛏️ Miner Expert — *Ruolo speciale*
+ 
+Chi completa **tutte le missioni del Miner Expert** ottiene questo titolo.
+ 
+- **Piccone unico** con incantesimi potenziati *(assegnato una sola volta)*
+---
+ 
+## ⚔️ Mob Hunter — *Ruolo speciale*
+ 
+Chi completa **tutte le missioni del Mob Hunter** ottiene questo titolo.
+ 
+- **Spada unica** con incantesimi potenziati *(assegnata una sola volta)*
+- **Arco unico** con incantesimi potenziati *(assegnato una sola volta)*
+---
+ 
+> 💡 *I vantaggi elencati potrebbero espandersi in futuro. Restate aggiornati!*
