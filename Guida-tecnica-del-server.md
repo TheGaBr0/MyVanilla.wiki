@@ -1,12 +1,13 @@
 ## Indice
 
 <pre>
-📁 Myvanilla Wiki 
-├── <a href="Città">🏙️ Città</a>
-│    └── <a href="Costituzione">📄 Costituzione delle Città</a>
-├── <a href="Guida-Tecnica-del-Server">⚙️ Guida tecnica server</a> &lt;-- sei qui
+📁 Myvanilla Wiki  
+├── <a href="Regolamento">📜 Regolamento</a>
+├── <a href="Ruoli">🎖️ Ruoli</a>
 ├── <a href="Premi-Giornalieri">🎁 Premi giornalieri</a>
-└── <a href="Ruoli">🎖️ Ruoli</a>
+├── <a href="Guida-Tecnica-Server">⚙️ Guida tecnica server</a> &lt;-- sei qui
+└── <a href="Città">🏙️ Città</a> 
+     └── <a href="Costituzione">📄 Costituzione delle Città</a>
 </pre>
 
 ---
