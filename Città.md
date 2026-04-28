@@ -1,0 +1,71 @@
+# 🏙️ Guida al Sistema delle Città
+
+Il sistema delle città è un'**iniziativa opzionale** del server, pensata per i giocatori che desiderano costruire e gestire una comunità in autonomia. La partecipazione non è obbligatoria.
+
+---
+
+## 📋 Requisiti per Fondare una Città
+
+Per fondare una città e ottenere il titolo di **Sindaco** sono necessari:
+
+- Possedere almeno il ruolo di **Membro**
+- Avere un gruppo di almeno **4 cittadini** pronti a stabilirsi nel territorio
+
+Soddisfatti questi requisiti, bisognerà **effettuare richiesta a uno degli Staffer** e sostenere un **colloquio informale di valutazione** con un membro dello Staff, per confermare la propria maturità e conoscenza delle regole.
+
+---
+
+## 📜 Regole e Costituzione
+
+Ogni sindaco riceve la **Costituzione delle Città**, redatta da TheGabro, che stabilisce le regole generali con **priorità assoluta** su qualsiasi altro regolamento interno.
+
+- Il sindaco può affiancare un proprio **regolamento locale**, purché non entri in conflitto con la Costituzione.
+
+> ⚠️ **Il regolamento generale del server e la Costituzione hanno sempre la priorità assoluta su qualsiasi altra norma.**
+
+---
+
+## 🗺️ Territorio e Claim
+
+- Il Sindaco riceve un **claim principale** che rappresenta i confini della città.
+- Il claim può essere espanso usando i propri blocchi-claim oppure richiedendo un **ampliamento extra allo Staff**, che valuterà la proposta.
+- Il territorio deve essere suddiviso in **lotti privati** assegnati ai cittadini.
+- È **vietato** impedire l'accesso ai lotti dei cittadini o ostruirli con costruzioni nel claim principale.
+
+---
+
+## 👤 Diritti del Cittadino
+
+- Il cittadino ha il **diritto esclusivo** sul proprio lotto: il Sindaco non può modificare, rimuovere o prendere nulla al suo interno senza il **consenso esplicito** del proprietario.
+- Il cittadino **non può essere rimosso arbitrariamente** dalla città. Lo sfratto richiede:
+  - ⏳ Un preavviso di **5 giorni**
+  - 📌 Un **cartello di avviso** sul lotto
+  - 📸 **Prove documentate** (screenshot)
+
+---
+
+## ⚖️ Sanzioni
+
+Il mancato rispetto delle regole comporta **sanzioni per l'intera comunità**, tra cui:
+
+- 🚫 **Scomunica** — rimozione totale del claim. Viene applicata quando la città diventa ingestibile, causa disturbo al server (es. rivolte o conflitti fuori controllo) o in caso di condotta incorretta del sindaco.
+
+La rimozione del claim può avvenire anche in caso di **inattività del sindaco superiore ai 2 mesi**.
+
+---
+
+## 🔄 Sostituzione del Sindaco
+
+In caso di sindaco assente, dimissionario o rimosso, i cittadini possono richiederne la sostituzione. La richiesta è valida se:
+
+- Almeno il **50% degli abitanti** è favorevole
+
+Questa procedura si applica sia in caso di **inattività prolungata** che di **dimissioni volontarie**.
+
+---
+
+## 💡 Nota Finale
+
+> La Costituzione e i regolamenti non possono prevedere ogni singola evenienza. Si presuppone che sindaci e cittadini agiscano sempre con **buon giudizio**.
+>
+> Lo Staff interverrà soltanto come **ultima risorsa** per risolvere conflitti.
