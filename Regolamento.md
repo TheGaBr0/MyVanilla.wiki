@@ -1,3 +1,17 @@
+## Indice
+
+<pre>
+📁 Myvanilla Wiki  
+├── <a href="Regolamento">📜 Regolamento</a> &lt;-- sei qui
+├── <a href="Ruoli">🎖️ Ruoli</a> 
+├── <a href="Premi-Giornalieri">🎁 Premi giornalieri</a> 
+├── <a href="Guida-Tecnica-Server">⚙️ Guida tecnica server</a> 
+└── <a href="Città">🏙️ Città</a> 
+     └── <a href="Costituzione">📄 Costituzione delle Città</a>
+</pre>
+
+---
+
 # Regolamento di Myvanilla
 
 Le seguenti norme costituiscono il regolamento ufficiale del server. Il rispetto di queste regole è condizione necessaria per la permanenza nella comunità. Il regolamento si fonda sul buon senso, sull'educazione e sul rispetto reciproco: comportamenti non esplicitamente citati ma contrari a tali principi saranno comunque oggetto di provvedimenti.
