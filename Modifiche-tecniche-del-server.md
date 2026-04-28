@@ -1,0 +1,124 @@
+# 🌍 MyVanilla — Guida Tecnica per Player
+
+> Simulation distance: 6 · View distance: 12 · Difficulty: Hard 
+---
+
+# 🌎 Mondo & RTP
+
+**Overworld**
+- Dimensioni: **30.000 x 30.000 blocchi**
+- Verrà espanso con le nuove versioni
+- RTP: teletrasporto tra **13.000 e 15.000 blocchi** (fascia esterna)
+- Claim attivati
+
+**Nether**
+- Dimensioni: **15.000 x 15.000 blocchi**
+- Verrà espanso con le nuove versioni
+- RTP: disattivato
+- Claim attivati
+
+**End**
+- Dimensioni: **infinito**
+- Reset a distanza di tempo variabile
+- RTP: disattivato
+- Claim disattivati
+
+---
+
+# 📏 Spawn & Distanze
+
+## 🧟 Dove spawnano i mob?
+
+| Distanza | Cosa succede |
+|---|---|
+| 0–24 blocchi | ❌ Nessuno spawn |
+| 24–80 blocchi | ✅ Spawn attivo |
+| 80–96 blocchi | ⚙️ Chunk attivi ma niente spawn |
+| 96+ blocchi | 💤 Chunk spenti |
+
+---
+
+# 👁️ Visibilità Entità
+
+Le entità troppo lontane diventano invisibili.
+
+| Tipo | Range base | Visibile fino a |
+|---|---|---|
+| Player | 80 bl | 64 bl |
+| Mostri | 64 bl | 51 bl |
+| Animali | 64 bl | 51 bl |
+| Misc | 48 bl | 38 bl |
+| Display | 128 bl | 102 bl |
+| Altri | 64 bl | 51 bl |
+
+---
+
+# ⏳ Despawn Item
+
+Alcuni item spariscono prima per migliorare le performance. Il tempo base per tutti gli item normali è **5 minuti**.
+
+| Item | Tempo |
+|---|---|
+| Ink sac | 15s |
+| Feather, armor stand | 30s |
+| Frecce | 45s |
+| Netherrack | ~20s |
+| Cobblestone, stone, dirt, andesite, granito, diorite, mele, sapling (tutti i tipi), rotten flesh, stick | 1 min |
+| Stone (blocco), spider eye | 1 min 30s |
+| Gravel, flint, fern | 2 min |
+
+---
+
+# 🪆 Collisioni
+
+- Gli armor stand **non hanno collisioni** sul server.
+- Tutte le altre entità hanno collisioni, ma quando ce ne sono più di 3 vicine, dalla quarta in poi il calcolo delle collisioni sarà disattivato. 
+
+---
+
+# ⚠️ Limiti Anti-Lag & Anti-Abuso
+
+Per prevenire abusi e ridurre il carico sul server, alcune entità e meccaniche hanno **limiti di spawn entro un determinato (e non pubblico) raggio di blocchi**:
+
+- Wither
+- Warden
+- TNT accese
+- Minecarts
+
+> Tentare di aggirare questi limiti porterà a sanzioni.
+
+---
+
+# 👨‍🌾 Villager
+
+- 50% di probabilità di diventare zombie villager
+- Lobotomize attivo 
+- > La "lobotomia villager" è un'ottimizzazione dell'AI che riduce la frequenza con cui i villager ricalcolano decisioni e pathfinding, per diminuire il carico sul server. In pratica mantengono le stesse funzionalità di trading e lavoro, ma con controlli meno frequenti e più leggeri. -> Ci mettono di più a fare le loro routines. 
+- Tempo di cura zombie villager: **3–5 minuti**
+
+---
+
+# 💀 Mob più forti (Hard+)
+
+Alcuni mob hanno più HP rispetto alla vanilla.
+
+| Mob                     | Server HP | Vanilla HP |
+| ----------------------- | --------- | ---------- |
+| Zombie / Husk / Drowned | 30        | 20         |
+| Skeleton                | 30        | 20         |
+| Bogged                  | 16        | 16         |
+| Stray                   | 20        | 20         |
+| Creeper                 | 35        | 20         |
+| Enderman                | 50        | 40         |
+| Witch                   | 26        | 26         |
+| Pillager / Vindicator   | 24        | 24         |
+| Evoker                  | 32        | 24         |
+| Piglin                  | 35        | 16         |
+| Piglin Brute            | 50        | 50         |
+| Hoglin / Zoglin         | 40        | 40         |
+| Guardian                | 30        | 30         |
+| Elder Guardian          | 120       | 80         |
+| Iron Golem              | 100       | 100        |
+| Ravager                 | 150       | 100        |
+| Wither                  | 600       | 300        |
+| Ender Dragon            | 900       | 200        |
