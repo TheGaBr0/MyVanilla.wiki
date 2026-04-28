@@ -1,8 +1,8 @@
 ## Indice
 
 <pre>
-📁 Myvanilla Wiki  &lt;
-├── <a href="Città">🏙️ Città</a> -- sei qui
+📁 Myvanilla Wiki  
+├── <a href="Città">🏙️ Città</a> &lt;-- sei qui
 │    └── <a href="Costituzione">📄 Costituzione delle Città</a>
 ├── <a href="Guida-Tecnica-del-Server">⚙️ Guida tecnica server</a>
 ├── <a href="Premi-Giornalieri">🎁 Premi giornalieri</a>
