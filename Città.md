@@ -1,3 +1,16 @@
+## Indice
+
+<pre>
+📁 Myvanilla Wiki  &lt;-- sei qui
+├── <a href="Città">🏙️ Città</a>
+│    └── <a href="Costituzione">📄 Costituzione delle Città</a>
+├── <a href="Guida-Tecnica-del-Server">⚙️ Guida tecnica server</a>
+├── <a href="Premi-Giornalieri">🎁 Premi giornalieri</a>
+└── <a href="Ruoli">🎖️ Ruoli</a>
+</pre>
+
+---
+
 # 🏙️ Guida al Sistema delle Città
 
 Il sistema delle città è un'**iniziativa opzionale** del server, pensata per i giocatori che desiderano costruire e gestire una comunità in autonomia. La partecipazione non è obbligatoria.
