@@ -54,6 +54,16 @@ Include tutti i vantaggi del **Membro+**, più:
 - Blocchi di claim guadagnati all'ora aumentati a **120**
 - **Riscatto automatico** dei premi giornalieri *(senza bisogno di `/claimrewards`)*
 ---
+
+## ✪ | Elite — *80 giorni di gioco*
+ 
+Include tutti i vantaggi del **Membro+**, più:
+ 
+- Nuove particelle applicabili anche alla **spada**: `totem of undying`, `raid_omen`
+  - È possibile applicare **3 particelle** alla volta
+- Blocchi di claim guadagnati all'ora aumentati a **150**
+- Fly temporanea da sistemare
+---
  
 ## 🔵 Cercatore — *Ruolo speciale*
  
