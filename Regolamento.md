@@ -70,7 +70,13 @@ Grief e raid sono consentiti esclusivamente nelle aree prive di claim. Il grief 
 
 ## Art. 9 — Mod e client modificati
 
-Sono vietate tutte le mod, hack e client modificati, nonché lo sfruttamento di glitch e bug che conferiscano vantaggi sleali. Sono consentite: mod di ottimizzazione client (es. Optifine), modifiche estetiche (es. Shader), HUD personalizzati (es. Better HUD), autoclicker esclusivamente su farm, minimappe (es. Xaero's Minimap) e mod per schematiche (es. Litematica).
+Sono vietate tutte le mod, hack e client modificati, nonché lo sfruttamento di glitch e bug che conferiscano vantaggi sleali. Sono consentite: 
+- mod di ottimizzazione client (es. Optifine)
+- modifiche estetiche (es. Shader) 
+- HUD personalizzati (es. Better HUD) 
+- autoclicker esclusivamente per farm dove è NECESSARIO (vedi Art. 16)
+- minimappe (es. Xaero's Minimap) e mod per schematiche (es. Litematica).
+- Mod per replay
 
 ---
 
@@ -107,3 +113,9 @@ Le decisioni dello Staff devono essere rispettate. È facoltà di ogni giocatore
 ## Art. 15 — Sanzioni
 
 La violazione di qualsiasi norma è punibile anche a posteriori, sulla base di testimonianze e log del server. Le sanzioni sono determinate unilateralmente dallo Staff in proporzione alla gravità dell'infrazione. Chi non intende rispettare il presente regolamento è libero di scegliere un server diverso. Myvanilla non è una democrazia: nel rispetto delle regole, ogni giocatore è libero di giocare come preferisce.
+
+---
+
+Art. 16 — Farming del tempo di gioco (Playtime)
+
+È vietato accumulare tempo di gioco (“playtime farming”) mediante l’utilizzo di programmi, mod o qualsiasi altro sistema che automatizzi i movimenti del client al fine di eludere il rilevamento dello stato di inattività (AFK).
