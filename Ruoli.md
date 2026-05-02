@@ -59,8 +59,8 @@ Include tutti i vantaggi del **Membro+**, più:
  
 Include tutti i vantaggi del **Membro+**, più:
  
-- Nuove particelle applicabili anche alla **spada**: `totem of undying`, `raid_omen`
-  - È possibile applicare **3 particelle** alla volta
+- Nuove particelle applicabili quando si **subisce danno**: `heart`
+  - È possibile applicare **4 particelle** alla volta
 - Blocchi di claim guadagnati all'ora aumentati a **150**
 - Possibilità di usare 1 ora di [fly temporanea](#fly-temporanea) alla settimana nei claim
 ---
