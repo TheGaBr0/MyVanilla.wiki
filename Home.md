@@ -16,4 +16,4 @@
 
 ---
 
-*Wiki curata dallo Staff di Myvanilla — aggiornata alla versione **1.21.4***
+*Wiki curata dallo Staff di Myvanilla***
