@@ -62,7 +62,7 @@ Include tutti i vantaggi del **Membro+**, più:
 - Nuove particelle applicabili anche alla **spada**: `totem of undying`, `raid_omen`
   - È possibile applicare **3 particelle** alla volta
 - Blocchi di claim guadagnati all'ora aumentati a **150**
-- Fly temporanea da sistemare
+- Possibilità di usare 1 ora di fly temporanea alla settimana nei claim
 ---
  
 ## 🔵 Cercatore — *Ruolo speciale*
@@ -70,6 +70,7 @@ Include tutti i vantaggi del **Membro+**, più:
 Chi trova **tutte le meraviglie** posizionate nel mondo normale diventa **Cercatore**.
  
 - Tag Cercatore
+- Possibilità di usare 20 minuti di fly temporanea alla settimana nei claim
 
 ---
  
@@ -90,4 +91,31 @@ Chi completa **tutte le missioni del Mob Hunter** ottiene questo titolo.
 - Tag Mob Hunter
 ---
  
-> 💡 *I vantaggi elencati potrebbero espandersi in futuro. Restate aggiornati!*
+### Fly temporanea
+
+Alcuni ruoli hanno diritto a un credito di volo settimanale, utilizzabile per volare liberamente nei claim. Il credito viene assegnato automaticamente ogni **lunedì**, a patto che il giocatore sia stato online nella settimana precedente.
+
+| Ruolo | Credito settimanale |
+|-------|-------------------|
+| ✪ Elite | 60 minuti |
+| 🔵 Cercatore | 20 minuti |
+
+> I crediti non utilizzati si accumulano settimana dopo settimana.
+
+#### Comandi
+
+- `/flycreditinfo` — mostra il credito di volo disponibile
+- `/flycredit <minuti>` — usa il credito per abilitare `/claimfly` per la durata scelta
+- `/claimfly` — attiva/disattiva il volo (disponibile per i minuti selezionati)
+
+#### Dove puoi volare
+
+Puoi volare nei claim dove sei trustato e nei tuoi claim personali.
+
+#### Attenzione
+
+> ⚠️ Se **esci da un claim** mentre voli, cadi e prendi danno.
+> ⚠️ Se il **credito scade** mentre sei in volo, cadi e prendi danno.
+
+
+
