@@ -62,7 +62,7 @@ Include tutti i vantaggi del **Membro+**, più:
 - Nuove particelle applicabili anche alla **spada**: `totem of undying`, `raid_omen`
   - È possibile applicare **3 particelle** alla volta
 - Blocchi di claim guadagnati all'ora aumentati a **150**
-- Possibilità di usare 1 ora di fly temporanea alla settimana nei claim
+- Possibilità di usare 1 ora di [fly temporanea](#fly-temporanea) alla settimana nei claim
 ---
  
 ## 🔵 Cercatore — *Ruolo speciale*
@@ -70,7 +70,7 @@ Include tutti i vantaggi del **Membro+**, più:
 Chi trova **tutte le meraviglie** posizionate nel mondo normale diventa **Cercatore**.
  
 - Tag Cercatore
-- Possibilità di usare 20 minuti di fly temporanea alla settimana nei claim
+- Possibilità di usare 20 minuti di [fly temporanea](#fly-temporanea) alla settimana nei claim
 
 ---
  
