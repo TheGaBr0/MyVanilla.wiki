@@ -116,6 +116,6 @@ La violazione di qualsiasi norma è punibile anche a posteriori, sulla base di t
 
 ---
 
-Art. 16 — Farming del tempo di gioco (Playtime)
+## Art. 16 — Farming del tempo di gioco (Playtime)
 
 È vietato accumulare tempo di gioco (“playtime farming”) mediante l’utilizzo di programmi, mod o qualsiasi altro sistema che automatizzi i movimenti del client al fine di eludere il rilevamento dello stato di inattività (AFK).
