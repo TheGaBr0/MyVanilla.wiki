@@ -115,6 +115,7 @@ Puoi volare nei claim dove sei trustato e nei tuoi claim personali.
 #### Attenzione
 
 > ⚠️ Se **esci da un claim** mentre voli, cadi e prendi danno.
+
 > ⚠️ Se il **credito scade** mentre sei in volo, cadi e prendi danno.
 
 
