@@ -5,7 +5,7 @@
 ├── <a href="Regolamento">📜 Regolamento</a>
 ├── <a href="Ruoli">🎖️ Ruoli</a> &lt;-- sei qui
 ├── <a href="Premi-Giornalieri">🎁 Premi giornalieri</a> 
-├── <a href="Guida-Tecnica-Server">⚙️ Guida tecnica server</a> 
+├── <a href="Guida-Tecnica-del-Server">⚙️ Guida tecnica server</a> 
 └── <a href="Città">🏙️ Città</a> 
      └── <a href="Costituzione">📄 Costituzione delle Città</a>
 </pre>
