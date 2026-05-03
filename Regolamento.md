@@ -80,7 +80,7 @@ Sono vietate tutte le mod, hack e client modificati, nonché lo sfruttamento di 
 
 ---
 
-## Art. 10 — Machine del lag
+## Art. 10 — Macchine del lag
 
 L'utilizzo di macchine da lag è severamente vietato. I chunk loader rientrano in questa categoria. Le costruzioni che sfruttano glitch o bug verranno rimosse senza preavviso.
 
