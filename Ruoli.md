@@ -112,11 +112,5 @@ Alcuni ruoli hanno diritto a un credito di volo settimanale, utilizzabile per vo
 
 Puoi volare nei claim dove sei trustato (builder o manager) e nei tuoi claim personali.
 
-#### Attenzione
-
-> ⚠️ Se **esci da un claim** mentre voli, cadi e prendi danno.
-
-> ⚠️ Se il **credito scade** mentre sei in volo, cadi e prendi danno.
-
 
 
