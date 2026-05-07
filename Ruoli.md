@@ -71,8 +71,10 @@ Chi trova **tutte le meraviglie** posizionate nel mondo normale diventa **Cercat
  
 - Tag Cercatore (Vedi il comando `/tags`
 - Possibilità di usare 20 minuti di [fly temporanea](#fly-temporanea) alla settimana nei claim
- 
-### Fly temporanea
+
+---
+
+# Fly temporanea
 
 Alcuni ruoli hanno diritto a un credito di volo settimanale, utilizzabile per volare liberamente nei claim. Il credito viene assegnato automaticamente ogni **lunedì**, a patto che il giocatore sia stato online nella settimana precedente.
 
