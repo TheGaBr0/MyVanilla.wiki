@@ -69,27 +69,8 @@ Include tutti i vantaggi del **Membro+**, più:
  
 Chi trova **tutte le meraviglie** posizionate nel mondo normale diventa **Cercatore**.
  
-- Tag Cercatore
+- Tag Cercatore (Vedi il comando `/tags`
 - Possibilità di usare 20 minuti di [fly temporanea](#fly-temporanea) alla settimana nei claim
-
----
- 
-## ⛏️ Miner Expert — *Ruolo speciale*
- 
-Chi completa **tutte le missioni del Miner Expert** ottiene questo titolo.
- 
-- **Piccone unico** con incantesimi potenziati *(assegnato una sola volta)*
-- Tag Miner Expert
----
- 
-## ⚔️ Mob Hunter — *Ruolo speciale*
- 
-Chi completa **tutte le missioni del Mob Hunter** ottiene questo titolo.
- 
-- **Spada unica** con incantesimi potenziati *(assegnata una sola volta)*
-- **Arco unico** con incantesimi potenziati *(assegnato una sola volta)*
-- Tag Mob Hunter
----
  
 ### Fly temporanea
 
