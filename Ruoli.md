@@ -69,7 +69,7 @@ Include tutti i vantaggi del **Membro+**, più:
  
 Chi trova **tutte le meraviglie** posizionate nel mondo normale diventa **Cercatore**.
  
-- Tag Cercatore (Vedi il comando `/tags`
+- Tag Cercatore (Vedi il comando `/tags`)
 - Possibilità di usare 20 minuti di [fly temporanea](#fly-temporanea) alla settimana nei claim
 
 ---
