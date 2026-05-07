@@ -113,7 +113,7 @@ Per prevenire abusi e ridurre il carico sul server, alcune entità e meccaniche 
 | Entità | Limite | Raggio | Effetto in caso di superamento del limite |
 |---|---|---|---|
 | Allay | 25 | 20 bl | removed (nessun drop rilasciato) |
-| Zombie | 15 | 24 bl | Rimremoved (nessun drop rilasciato)ossi |
+| Zombie | 15 | 24 bl | removed (nessun drop rilasciato) |
 | Skeleton | 15 | 24 bl | removed (nessun drop rilasciato) |
 
 > I mob addomesticati, nominati, al guinzaglio o montati sono **esclusi** dai limiti.
