@@ -92,14 +92,34 @@ Alcuni item spariscono prima per migliorare le performance. Il tempo base per tu
 
 # ⚠️ Limiti Anti-Lag & Anti-Abuso
 
-Per prevenire abusi e ridurre il carico sul server, alcune entità e meccaniche hanno **limiti di spawn entro un determinato (e non pubblico) raggio di blocchi**:
+Per prevenire abusi e ridurre il carico sul server, alcune entità e meccaniche hanno limiti entro un determinato raggio di blocchi:
 
-- Wither
-- Warden
-- TNT accese
-- Minecarts
+## Sempre attivi
+
+| Entità | Limite | Raggio | Effetto in caso di superamento del limite |
+|---|---|---|---|
+| Wither | - | - | spawn-not-allowed |
+| Warden | - | - | spawn-not-allowed |
+| TNT accese | - | - | removed |
+| Minecarts | - | - | spawn-not-allowed |
+| Tutti gli animali | 15 | 10 bl | remove-random-movement, remove-awareness |
+| Stessa specie (animali) | 25 | 24 bl | disable-breeding |
+| Silverfish | 20 per chunk | stesso chunk | removed (nessun drop rilasciato) |
+| Phantom | 2 | 24 bl | removed (nessun drop rilasciato) |
+| Villager | 20 | 24 bl | disable-breeding |
+
+## Solo in caso di lag (>45 MSPT)
+
+| Entità | Limite | Raggio | Effetto in caso di superamento del limite |
+|---|---|---|---|
+| Allay | 25 | 20 bl | removed (nessun drop rilasciato) |
+| Zombie | 15 | 24 bl | Rimremoved (nessun drop rilasciato)ossi |
+| Skeleton | 15 | 24 bl | removed (nessun drop rilasciato) |
+
+> I mob addomesticati, nominati, al guinzaglio o montati sono **esclusi** dai limiti.
 
 > Tentare di aggirare questi limiti porterà a sanzioni.
+
 
 ---
 
