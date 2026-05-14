@@ -1,4 +1,3 @@
-# Guida del MyVanilla
 ###### Non appena entrati vi comparirà il codice di condotta del server, il quale si consiglia vivamente di leggere per giocare con serenità e correttezza nei confronti degli altri.
 
 <img src="https://i.imgur.com/SnVVw6l.gif" width="500" alt="Demo claim MyVanilla">
