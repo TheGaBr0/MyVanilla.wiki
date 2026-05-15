@@ -22,9 +22,9 @@
 Login | Premio
 -- | --
 1 – 9 | 20 blocchi di claim
-10 | 🪨 1 stack di blocchi di tufo
+10 | 🪨 16 blocchi di resina + 16 blocchi di quarzo + 16 blocchi di tufo
 11 – 19 | 30 blocchi di claim
-20 | 🧨 1 stack di polvere da sparo + 1 stack di blocchi di resina
+20 | 🧨 1 stack di polvere da sparo + 2 trial key
 21 – 29 | 40 blocchi di claim
 30 | 💎 3 scrap di netherite + 1 stack blocchi di quarzo + 50 blocchi di claim
 
