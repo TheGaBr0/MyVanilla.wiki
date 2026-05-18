@@ -14,7 +14,7 @@
 
 # 🌍 MyVanilla — Guida Tecnica per Player
 
-> Simulation distance: 6 · View distance: 12 · Difficulty: Hard 
+> Simulation distance: 5 · View distance: 8 · Difficulty: Hard 
 ---
 
 # 🌎 Mondo & RTP
@@ -127,8 +127,9 @@ Per prevenire abusi e ridurre il carico sul server, alcune entità e meccaniche 
 
 - 50% di probabilità di diventare zombie villager
 - Lobotomize attivo 
-- > La "lobotomia villager" è un'ottimizzazione dell'AI che riduce la frequenza con cui i villager ricalcolano decisioni e pathfinding, per diminuire il carico sul server. In pratica mantengono le stesse funzionalità di trading e lavoro, ma con controlli meno frequenti e più leggeri. -> Ci mettono di più a fare le loro routines. 
+- > La "lobotomia villager" essenzialmente blocca l'AI dei villager che non possono muoversi, ad eccezione per il trading. Viene usata specialmente per farm o trading hall dove l'AI completa ai villager bloccati nei cunicoli è inutile ad eccezione, per l'appunto, del trading.
 - Tempo di cura zombie villager: **3–5 minuti**
+- I villager oltre i 32 blocchi dal player avranno la loro AI completamente rimossa (non faranno nulla, no lavoro, no breeding)
 
 ---
 
