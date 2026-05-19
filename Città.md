@@ -43,7 +43,7 @@ Ogni sindaco riceve la **Costituzione delle Città**, redatta da TheGabro, che s
 
 - Il Sindaco riceve un **claim principale** che rappresenta i confini della città.
 - Il claim può essere espanso usando i propri blocchi-claim oppure richiedendo un **ampliamento extra allo Staff**, che valuterà la proposta.
-- Il territorio deve essere suddiviso in **lotti privati** assegnati ai cittadini.
+- Il territorio può essere suddiviso in **lotti privati** assegnati ai cittadini.
 - È **vietato** impedire l'accesso ai lotti dei cittadini o ostruirli con costruzioni nel claim principale.
 
 ---
