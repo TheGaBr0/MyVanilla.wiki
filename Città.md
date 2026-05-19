@@ -23,7 +23,7 @@ Il sistema delle città è un'**iniziativa opzionale** del server, pensata per i
 Per fondare una città e ottenere il titolo di **Sindaco** sono necessari:
 
 - Possedere almeno il ruolo di **Membro**
-- Avere un gruppo di almeno **4 cittadini** pronti a stabilirsi nel territorio
+- Avere un gruppo di almeno **4 cittadini (sindaco ESCLUSO)** pronti a stabilirsi nel territorio
 
 Soddisfatti questi requisiti, bisognerà **effettuare richiesta a uno degli Staffer** e sostenere un **colloquio informale di valutazione** con un membro dello Staff, per confermare la propria maturità e conoscenza delle regole.
 
