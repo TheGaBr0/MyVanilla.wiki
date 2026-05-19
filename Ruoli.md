@@ -7,7 +7,7 @@
 ├── <a href="Premi-Giornalieri">🎁 Premi giornalieri</a> 
 ├── <a href="Guida-Tecnica-del-Server">⚙️ Guida tecnica server</a> 
 └── <a href="Città">🏙️ Città</a> 
-     └── <a href="Costituzione">📄 Costituzione delle Città</a>
+     └── <a href="https://github.com/TheGaBr0/MyVanilla/blob/main/costituzione.pdf">📄 Costituzione delle Città</a>
 </pre>
 
 ---
