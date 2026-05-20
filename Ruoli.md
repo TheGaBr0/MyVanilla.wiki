@@ -75,9 +75,11 @@ Chi trova **tutte le meraviglie** posizionate nel mondo normale diventa **Cercat
 
 ---
 
-# Fly temporanea
+## ✈️ Fly temporanea
 
-Alcuni ruoli hanno diritto a un credito di volo settimanale, utilizzabile per volare liberamente nei claim. Il credito viene assegnato automaticamente ogni **lunedì**, a patto che il giocatore sia stato online nella settimana precedente.
+Alcuni ruoli ricevono ogni settimana un **credito di volo**, utilizzabile per volare liberamente nei claim.
+
+Il credito viene assegnato automaticamente ogni **lunedì**, a patto che il giocatore sia stato online almeno una volta nella settimana precedente.
 
 | Ruolo | Credito settimanale |
 |-------|-------------------|
@@ -86,15 +88,35 @@ Alcuni ruoli hanno diritto a un credito di volo settimanale, utilizzabile per vo
 
 > I crediti non utilizzati si accumulano settimana dopo settimana.
 
+### Come funziona
+
+Il sistema della fly temporanea funziona in due fasi:
+
+1. Con `/flycredit <minuti>` scegli quanti minuti del tuo credito vuoi utilizzare.
+2. Una volta confermato, ottieni il permesso di usare `/claimfly` per il tempo selezionato.
+
+Esempio:
+- `/flycredit 30` → sblocca l'uso di `/claimfly` per 30 minuti.
+
+> ⏳ Il timer parte immediatamente dopo l'uso di `/flycredit` e continua a scorrere anche se vai offline.
+
+Durante il tempo scelto puoi attivare o disattivare liberamente il volo con `/claimfly`.
+
+---
+
 #### Comandi
 
 - `/flycreditinfo` — mostra il credito di volo disponibile
-- `/flycredit <minuti>` — usa il credito per abilitare `/claimfly` per la durata scelta
-- `/claimfly` — attiva/disattiva il volo (disponibile per i minuti selezionati)
+- `/flycredit <minuti>` — consuma parte del credito e abilita `/claimfly` per quel tempo
+- `/claimfly` — attiva/disattiva il volo finché il tempo acquistato è ancora attivo
+
+---
 
 #### Dove puoi volare
 
-Puoi volare nei claim dove sei trustato (builder o manager) e nei tuoi claim personali.
+Puoi usare il volo:
+- nei tuoi claim personali
+- nei claim dove sei trustato come **builder** o **manager**
 
 
 
