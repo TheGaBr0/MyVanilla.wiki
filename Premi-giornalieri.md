@@ -26,7 +26,7 @@ Login | Premio
 11 – 19 | 30 blocchi di claim
 20 | 🧨 1 stack di polvere da sparo + 2 trial key
 21 – 29 | 40 blocchi di claim
-30 | 💎 3 scrap di netherite + 1 stack blocchi di quarzo + 50 blocchi di claim
+30 | 💎 3 scrap di netherite + 1 ominous key + 50 blocchi di claim
 
 
 <hr>
