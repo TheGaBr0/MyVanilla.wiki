@@ -41,14 +41,16 @@
 
 # 📏 Spawn & Distanze
 
-## 🧟 Dove spawnano i mob?
-
-| Distanza | Cosa succede |
+## 🧟 Mob: spawn e despawn
+ 
+| Distanza dal giocatore | Cosa succede |
 |---|---|
-| 0–24 blocchi | ❌ Nessuno spawn |
+| 0–24 blocchi | ❌ Nessuno spawn (zona troppo vicina) |
 | 24–64 blocchi | ✅ Spawn attivo |
-| 64+ blocchi | 💤 Chunk spenti |
-
+| 25–29 blocchi | ✅ Mob sicuri, nessun despawn |
+| 30–64 blocchi | 🎲 Soft despawn: ogni tick c'è una probabilità (crescente con la distanza) che il mob despawni |
+| 64+ blocchi | 💀 Hard despawn: il mob despawna istantaneamente, garantito, indipendentemente dalla difficoltà |
+ 
 ---
 
 # 👁️ Visibilità Entità
