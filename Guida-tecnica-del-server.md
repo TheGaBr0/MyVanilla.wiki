@@ -105,7 +105,8 @@ Per prevenire abusi e ridurre il carico sul server, alcune entità e meccaniche 
 | Minecarts | - | - | spawn-not-allowed |
 | Tutti gli animali | 15 | 10 bl | remove-random-movement, remove-awareness |
 | Stessa specie (animali) | 25 | 24 bl | disable-breeding |
-| Silverfish | 20 per chunk | stesso chunk | removed (nessun drop rilasciato) |
+| Raiders e streghe | 15 | stesso chunk | remove |
+| Silverfish | 20 | stesso chunk | removed (nessun drop rilasciato) |
 | Phantom | 2 | 24 bl | removed (nessun drop rilasciato) |
 | Villager | 20 | 24 bl | disable-breeding |
 
