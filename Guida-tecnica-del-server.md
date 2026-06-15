@@ -49,7 +49,7 @@
 | 24–64 blocchi | ✅ Spawn attivo |
 | 25–29 blocchi | ✅ Mob sicuri, nessun despawn |
 | 30–64 blocchi | 🎲 Soft despawn: ogni tick c'è una probabilità (crescente con la distanza) che il mob despawni |
-| 64+ blocchi | 💀 Hard despawn: il mob despawna istantaneamente, garantito, indipendentemente dalla difficoltà |
+| 64+ blocchi | 💀 Hard despawn: il mob despawna istantaneamente, garantito |
  
 ---
 
