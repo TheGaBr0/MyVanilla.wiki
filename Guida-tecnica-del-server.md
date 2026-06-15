@@ -46,9 +46,8 @@
 | Distanza | Cosa succede |
 |---|---|
 | 0–24 blocchi | ❌ Nessuno spawn |
-| 24–80 blocchi | ✅ Spawn attivo |
-| 80–96 blocchi | ⚙️ Chunk attivi ma niente spawn |
-| 96+ blocchi | 💤 Chunk spenti |
+| 24–64 blocchi | ✅ Spawn attivo |
+| 64+ blocchi | 💤 Chunk spenti |
 
 ---
 
