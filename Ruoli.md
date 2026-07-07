@@ -75,6 +75,33 @@ Chi trova **tutte le meraviglie** posizionate nel mondo normale diventa **Cercat
 
 ---
 
+## 🌾 Farmer — *Ruolo speciale*
+
+Chi completa **tutte le missioni dell'agricoltura** diventa **Farmer**.
+
+- Tag Farmer (Vedi il comando `/tags`)
+- **Zappa di diamante** esclusiva, senza incantesimi: le piantagioni raccolte con essa vengono **ripiantate automaticamente**
+
+---
+
+## ⚔️ Hunter — *Ruolo speciale*
+
+Chi completa **tutte le missioni del combattimento** diventa **Hunter**.
+
+- Tag Hunter (Vedi il comando `/tags`)
+- **Spada di diamante** esclusiva, senza incantesimi: ogni colpo inferto a una qualsiasi entità ha il **25% di probabilità di curarti**
+
+---
+
+## ⛏️ Miner — *Ruolo speciale*
+
+Chi completa **tutte le missioni del minatore** diventa **Miner**.
+
+- Tag Miner (Vedi il comando `/tags`)
+- **Piccone di diamante** esclusivo con **Unbreaking V**: scava **3 blocchi alla volta**
+
+---
+
 ## ✈️ Fly temporanea
 
 Alcuni ruoli ricevono ogni settimana un **credito di volo**, utilizzabile per volare liberamente nei claim.
