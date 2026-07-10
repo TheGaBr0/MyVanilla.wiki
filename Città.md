@@ -6,7 +6,7 @@
 ├── <a href="Ruoli">🎖️ Ruoli</a>
 ├── <a href="Premi-Giornalieri">🎁 Premi giornalieri</a>
 ├── <a href="Guida-Tecnica-del-Server">⚙️ Guida tecnica server</a>
-├── <a href="Città">🏙️ Città</a> -- Sei qui
+├── <a href="Città">🏙️ Città</a> &lt; sei qui
      └── <a href="https://github.com/TheGaBr0/MyVanilla/blob/main/costituzione.pdf">📄 Costituzione delle Città</a>
 └── <a href="MyVanilla's Brawl">⚔️ MyVanilla's Brawl</a>
 </pre>
