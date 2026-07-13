@@ -90,7 +90,7 @@ Chi completa **tutte le missioni dell'agricoltura** diventa **Farmer**.
 Chi completa **tutte le missioni del combattimento** diventa **Hunter**.
 
 - Tag Hunter (Vedi il comando `/tags`)
-- **Spada di diamante** esclusiva, senza incantesimi: ogni colpo inferto a una qualsiasi entità ha il **25% di probabilità di curarti**
+- **Spada di netherite** esclusiva, senza incantesimi: ogni colpo inferto a una qualsiasi entità ha il **25% di probabilità di curarti**
 
 ---
 
