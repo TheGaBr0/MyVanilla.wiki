@@ -132,6 +132,7 @@ Per prevenire abusi e ridurre il carico sul server, alcune entità e meccaniche 
 - Lobotomize attivo 
 - > La "lobotomia villager" essenzialmente blocca l'AI dei villager che non possono muoversi, ad eccezione per il trading. Viene usata specialmente per farm o trading hall dove l'AI completa ai villager bloccati nei cunicoli è inutile ad eccezione, per l'appunto, del trading.
 - Tempo di cura zombie villager: **3–5 minuti**
+  - Lo sconto derivante dalla cura viene applicato a TUTTI i player in un raggio di 50 blocchi dal villager curato. 
 - I villager oltre i 32 blocchi dal player avranno la loro AI completamente rimossa (non faranno nulla, no lavoro, no breeding)
 
 ---
