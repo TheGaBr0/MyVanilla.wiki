@@ -80,7 +80,7 @@ Alcuni item spariscono prima per migliorare le performance. Il tempo base per tu
 | Frecce | 45s |
 | Netherrack | ~20s |
 | Cobblestone, stone, dirt, andesite, granito, diorite, mele, sapling (tutti i tipi), rotten flesh, stick | 1 min |
-| Stone (blocco), spider eye | 1 min 30s |
+| Stone (blocco), spider eye, torce | 1 min 30s |
 | Gravel, flint, fern | 2 min |
 
 ---
