@@ -15,7 +15,7 @@
 
 # 🌍 MyVanilla — Guida Tecnica per Player
 
-> Simulation distance: 4 · View distance: 8 · Difficulty: Hard 
+> Simulation distance: 4 · View distance: 9 · Difficulty: Hard 
 ---
 
 # 🌎 Mondo & RTP
