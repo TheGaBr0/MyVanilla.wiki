@@ -75,8 +75,8 @@ Alcuni item spariscono prima per migliorare le performance. Il tempo base per tu
 
 | Tempo | Item |
 |---|---|
-| **1 min** | Feather, armor stand, frecce (arrow), netherrack, cobblestone, dirt, andesite, granito, diorite, mele, sapling (tutti i tipi), rotten flesh, stick, gravel |
-| **1 min 30s** | Ink sac, stone (blocco), spider eye, torce, fern, flint |
+| **1 min** | Feather, armor stand, frecce, netherrack, cobblestone, dirt, andesite, granito, diorite, mele, sapling (tutti i tipi), rotten flesh, stick, gravel |
+| **1 min 30s** | Ink sac, stone, spider eye, torce, fern, flint |
 
 ---
 
