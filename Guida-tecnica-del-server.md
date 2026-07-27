@@ -73,15 +73,10 @@ Le entità troppo lontane diventano invisibili.
 
 Alcuni item spariscono prima per migliorare le performance. Il tempo base per tutti gli item normali è **5 minuti**.
 
-| Item | Tempo |
+| Tempo | Item |
 |---|---|
-| Ink sac | 15s |
-| Feather, armor stand | 30s |
-| Frecce | 45s |
-| Netherrack | ~20s |
-| Cobblestone, stone, dirt, andesite, granito, diorite, mele, sapling (tutti i tipi), rotten flesh, stick | 1 min |
-| Stone (blocco), spider eye, torce | 1 min 30s |
-| Gravel, flint, fern | 2 min |
+| **1 min** | Feather, armor stand, frecce (arrow), netherrack, cobblestone, dirt, andesite, granito, diorite, mele, sapling (tutti i tipi), rotten flesh, stick, gravel |
+| **1 min 30s** | Ink sac, stone (blocco), spider eye, torce, fern, flint |
 
 ---
 
