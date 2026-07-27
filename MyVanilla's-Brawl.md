@@ -58,7 +58,7 @@ Non vuoi partecipare? Puoi comunque assistere all'evento con:
 
 ## Regole del colosseo
 
-**Modalità Tutti contro Tutti!** : **NIENTE TEAMING**, ognuno gioca per sé (tranne per l'eccezione sottostante)
+**Modalità Tutti contro Tutti!** : **NIENTE TEAMING**, ognuno gioca per sé.
 
 All'interno del colosseo sono **disattivati/bloccati** diversi item e azioni, tra cui:
 - Elitra
@@ -71,7 +71,6 @@ All'interno del colosseo sono **disattivati/bloccati** diversi item e azioni, tr
 - Piazzare veicoli
 - Uso dell'acciarino
 
-> Il teaming è consentito solo ed esclusivamente quando rimangono 3 giocatori in partita, situazione nella quale è considerato naturale che due giocatori si alleino temporaneamente per eliminare il più forte o il più debole.
 
 Si invitano i giocatori e gli spettatori a registrare durante l'evento in modo da avere prove in caso qualcuno non rispetti le regole. 
 
