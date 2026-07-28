@@ -92,6 +92,8 @@ Vieni automaticamento eliminato se:
 Il vincitore verrà teletrasportato allo spawn e riceverà i seguenti premi:
   - Titolo unico che rimarrà fino all'evento successivo
   - 2 frammenti di ***GABRONITE***
+Il finalista, chi arriva secondo, riceverà invece 2 pezzi di **Nenite**. 
+
 
 Se gli ultimi giocatori si eliminano a vicenda, **non c'è vincitore** e nessun premio viene assegnato
 
@@ -105,3 +107,7 @@ Il blocco può essere scambiato con lo staff per realizzare **un desiderio**. Po
 - Armi e armature con incantesimi non vanilla
 - Avere un vantaggio estetico unico come particelle e/o targhette
 etc...avete letteralmente infinite possibilità! 
+
+#### Nenite
+
+Come per la Gabronite, la Nenite è uno speciale materiale ottenibile solo attraverso eventi. Esso consiste in una sola forma, il pezzo di Nenite. Con 4 pezzi di Nenite si può generare un frammento di Gabronite. 
