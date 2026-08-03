@@ -79,6 +79,16 @@ Questa procedura si applica sia in caso di **inattività prolungata** che di **d
 
 ---
 
+## 📪 Categoria Discord Dedicata (Opzionale)
+
+Per facilitare l'organizzazione e la comunicazione interna, ogni Sindaco ha la possibilità di richiedere una categoria  Discord riservata per la propria città.
+
+- La categoria sarà composta da 3 canali totali (2 canali testuali e 1 canale vocale).
+- Essa verrà creata assegnando tutti i poteri di gestione al Sindaco, che potrà amministrare la sezione in totale autonomia (nel limite dei 3 canali) ed inserire i propri cittadini.
+
+Per richiedere la categoria della propria città, il Sindaco dovrà scrivere a isabel8877.
+---
+
 ## 💡 Nota Finale
 
 > La Costituzione e i regolamenti non possono prevedere ogni singola evenienza. Si presuppone che sindaci e cittadini agiscano sempre con **buon giudizio**.
