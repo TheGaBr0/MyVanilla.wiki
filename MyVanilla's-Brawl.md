@@ -20,7 +20,7 @@ Benvenuto al **MyVanilla's Brawl**, l'evento PvP settimanale del server! Tutti i
 ---
 
 ## Quando si svolge
-L'evento si terrà **ogni domenica** alle ore **20:00**
+L'evento si terrà **ogni domenica** alle ore **---** [attualmente in manutenzione]
 
 Quando sarà il momento, sarai avvisato in chat 5 minuti prima dell'inizio dell'evento, ricordandoti di iscriverti ed entrare nell'arena
 
