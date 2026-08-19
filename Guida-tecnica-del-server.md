@@ -21,9 +21,9 @@
 # 🌎 Mondo & RTP
 
 **Overworld**
-- Dimensioni: **30.000 x 30.000 blocchi**
+- Dimensioni: **45.000 x 45.000 blocchi**
 - Verrà espanso con le nuove versioni
-- RTP: teletrasporto tra **13.000 e 15.000 blocchi** (fascia esterna)
+- RTP: teletrasporto tra **13.000 e 17.000 blocchi** 
 - Claim attivati
 
 **Nether**
