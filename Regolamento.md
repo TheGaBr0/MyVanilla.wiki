@@ -67,6 +67,8 @@ Il PVP è attivo per impostazione predefinita, ma viene automaticamente disabili
 
 Grief e raid sono consentiti esclusivamente nelle aree prive di claim. Il grief effettuato tramite lava, fuoco o acqua è sempre vietato. Grieffare o raidare ripetutamente gli stessi giocatori, in particolare i nuovi utenti, è classificato come bullismo ed è soggetto a sanzione.
 
+I grief eccessivi o sproporzionati possono essere soggetti a rollback in qualsiasi momento, a discrezione dello staff, e possono comportare sanzioni per i giocatori responsabili, soprattutto se questi sono stati precedentemente avvertiti di interrompere tali comportamenti. A titolo esemplificativo, la realizzazione di strutture o barriere eccessive come muri di ossidiana può essere considerata grief esagerato e quindi rimossa tramite rollback e sanzionata.
+
 ---
 
 ## Art. 9 — Mod e client modificati
