@@ -103,6 +103,15 @@ Chi completa **tutte le missioni del minatore** diventa **Miner**.
 
 ---
 
+## 🪓 Lumberjack — *Ruolo speciale*
+
+Chi completa **tutte le missioni del boscaiolo** diventa **Lumberjack**.
+
+- Tag Lumberjack (Vedi il comando `/tags`)
+- **Ascia di diamante** esclusiva con **Unbreaking V**: abbatte **l'intero albero con un solo colpo** *(accovacciati per tagliare un singolo blocco)*
+
+---
+
 ## ✈️ Fly temporanea
 
 Alcuni ruoli ricevono ogni settimana un **credito di volo**, utilizzabile per volare liberamente nei claim.
