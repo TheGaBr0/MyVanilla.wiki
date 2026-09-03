@@ -53,7 +53,7 @@ I giocatori maggiorenni sono tenuti a non intrattenere rapporti inappropriati co
 
 ## Art. 6 — PVP
 
-Il PVP è attivo per impostazione predefinita, ma viene automaticamente disabilitato nelle aree claimate e nella zona di spawn. Ogni giocatore può gestire il proprio stato tramite `/pvp on` e `/pvp off`. La disattivazione del PVP non garantisce protezione assoluta: trappole e ambienti pericolosi rimangono un rischio. Fanno eccezione i cristalli dell'End.
+Il PVP è attivo per impostazione predefinita, ma viene automaticamente disabilitato nelle aree claimate e nella zona di spawn, le quali sono considerate aree sicure. Ogni giocatore può gestire il proprio stato tramite `/pvp on` e `/pvp off`. La disattivazione del PVP non garantisce protezione assoluta: trappole e ambienti pericolosi rimangono un rischio non protetto da questo regolamento. Fanno eccezione i cristalli dell'End che invece non possono essere usati per killare persone col pvp off.
 
 ---
 
