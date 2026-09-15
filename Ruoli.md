@@ -81,7 +81,7 @@ Chi trova **tutte le meraviglie** posizionate nel mondo normale diventa **Cercat
 Chi completa **tutte le missioni dell'agricoltura** diventa **Farmer**.
 
 - Tag Farmer (Vedi il comando `/tags`)
-- **Zappa di diamante** esclusiva, senza incantesimi: le piantagioni raccolte con essa vengono **ripiantate automaticamente**
+- **Zappa di netherite** esclusiva, senza incantesimi: le piantagioni raccolte con essa vengono **ripiantate automaticamente**
 
 ---
 
@@ -99,7 +99,7 @@ Chi completa **tutte le missioni del combattimento** diventa **Hunter**.
 Chi completa **tutte le missioni del minatore** diventa **Miner**.
 
 - Tag Miner (Vedi il comando `/tags`)
-- **Piccone di diamante** esclusivo con **Unbreaking V**: scava **3 blocchi alla volta**
+- **Piccone di netherite** esclusivo con **Unbreaking V**: scava **3 blocchi alla volta**
 
 ---
 
@@ -108,7 +108,7 @@ Chi completa **tutte le missioni del minatore** diventa **Miner**.
 Chi completa **tutte le missioni del boscaiolo** diventa **Lumberjack**.
 
 - Tag Lumberjack (Vedi il comando `/tags`)
-- **Ascia di diamante** esclusiva con **Unbreaking V**: abbatte **l'intero albero con un solo colpo** *(accovacciati per tagliare un singolo blocco)*
+- **Ascia di netherite** esclusiva con **Unbreaking V**: abbatte **l'intero albero con un solo colpo** *(accovacciati per tagliare un singolo blocco)*
 
 ---
 
