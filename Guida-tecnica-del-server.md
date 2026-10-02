@@ -4,7 +4,7 @@
 📁 Myvanilla Wiki  
 ├── <a href="Regolamento">📜 Regolamento</a>
 ├── <a href="Ruoli">🎖️ Ruoli</a>
-├── <a href="Premi-Giornalieri">🎁 Premi giornalieri</a>
+├── <a href="Premi-Ottenibili">🎁 Premi ottenibili</a>
 ├── <a href="Guida-Tecnica-del-Server">⚙️ Guida tecnica server</a> &lt;-- sei qui
 ├── <a href="Città">🏙️ Città</a>
      └── <a href="https://github.com/TheGaBr0/MyVanilla/blob/main/costituzione.pdf">📄 Costituzione delle Città</a>
