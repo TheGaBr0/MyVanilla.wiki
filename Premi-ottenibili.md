@@ -30,8 +30,30 @@ Per ogni voto ricevi:
 
 | Premio | Dettaglio |
 |---|---|
-| 🧱 **150 blocchi di claim** |  |
-| 🔙 **Comando `/back`** | Puoi usarlo per **3 giorni** dal voto |
+| 🧱 **Blocchi di claim** | Da **150** fino a **500**, in base alla tua serie di voti (vedi sotto) |
+| 🔙 **Comando `/back`** | **3 giorni** dal voto (**7 giorni** per Veterani ed Elite) |
+
+### 🔥 Serie di voti consecutivi
+
+Più giorni di fila voti, più blocchi ricevi a ogni voto. Ogni **7 giorni consecutivi** il premio sale di **50 blocchi**, fino al massimo di **500**.
+
+| Giorni di voto consecutivi | Blocchi per ogni voto |
+|---|---|
+| Meno di 7 | 150 |
+| 7 | 200 |
+| 14 | 250 |
+| 21 | 300 |
+| 28 | 350 |
+| 35 | 400 |
+| 42 | 450 |
+| 49 | 500 |
+
+**Esempio**
+- Voti per 10 giorni di fila: nei primi 7 giorni prendi 150, dall'8° giorno ne prendi 200.
+- Al 14° giorno di fila sali a 250.
+- Dopo 49 giorni consecutivi arrivi a 500 e ci resti finché continui a votare.
+
+> ⚠️ **Se salti un giorno perdi i progressi** e ricominci da 150. Vota ogni giorno per tenerti il bonus!
 
 ---
 
