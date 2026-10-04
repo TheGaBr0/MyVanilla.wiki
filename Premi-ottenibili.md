@@ -51,7 +51,7 @@ Più giorni di fila voti, più blocchi ricevi a ogni voto. Ogni **7 giorni conse
 **Esempio**
 - Voti per 10 giorni di fila: nei primi 7 giorni prendi 150, dall'8° giorno ne prendi 200.
 - Al 14° giorno di fila sali a 250.
-- Dopo 49 giorni consecutivi arrivi a 500 e ci resti finché continui a votare.
+- Dopo 56 giorni consecutivi (di cui gli ultimi 7 con 500 per voto) si riparte da 150.
 
 > ⚠️ **Se salti un giorno perdi i progressi** e ricominci da 150. Vota ogni giorno per tenerti il bonus!
 
