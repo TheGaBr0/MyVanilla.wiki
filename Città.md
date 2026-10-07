@@ -52,7 +52,7 @@ Ogni sindaco riceve la **Costituzione delle Città**, redatta da TheGabro, che s
 ## 👤 Diritti del Cittadino
 
 - Il cittadino ha il **diritto esclusivo** sul proprio lotto: il Sindaco non può modificare, rimuovere o prendere nulla al suo interno senza il **consenso esplicito** del proprietario.
-- Il cittadino **non può essere rimosso arbitrariamente** dalla città. Lo sfratto richiede:
+- Il cittadino **non può essere rimosso arbitrariamente** dalla città (a meno di contratto di guerra). Lo sfratto richiede:
   - ⏳ Un preavviso di **5 giorni**
   - 📌 Un **cartello di avviso** sul lotto
   - 📸 **Prove documentate** (screenshot)
