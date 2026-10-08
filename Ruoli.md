@@ -54,7 +54,7 @@ Include tutti i vantaggi del **Membro+**, più:
 - Ordinamento degli inventari di **casse** (enderchest, shulker, ecc.) con `SHIFT + TASTO DESTRO` su uno spazio vuoto
 - Blocchi di claim guadagnati all'ora aumentati a **120**
 - **Riscatto automatico** dei premi giornalieri *(senza bisogno di `/claimrewards`)*
-- Possibilità di uso del `/back` senza necessità di voto
+- Votare garantisce l'uso del `/back` per una settimana invece che per 3 giorni.
 ---
 
 ## ✪ | Elite — *80 giorni di gioco*
