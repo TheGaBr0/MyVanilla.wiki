@@ -7,7 +7,8 @@
 ├── <a href="Premi-Ottenibili">🎁 Premi ottenibili</a> &lt;-- sei qui
 ├── <a href="Guida-Tecnica-del-Server">⚙️ Guida tecnica server</a> 
 ├── <a href="Città">🏙️ Città</a>
-     └── <a href="https://github.com/TheGaBr0/MyVanilla/blob/main/costituzione.pdf">📄 Costituzione delle Città</a>
+     ├── <a href="https://github.com/TheGaBr0/MyVanilla/blob/main/costituzione.pdf">📄 Costituzione delle Città</a>
+     └── <a href="guerra_tra_città">⚔️ Guerra tra Città</a>
 └── <a href="MyVanilla's Brawl">⚔️ MyVanilla's Brawl</a>
 </pre>
 
@@ -91,7 +92,8 @@ Tramite il comando è possibile visualizzare tre categorie di premi, navigabili 
 ├── <a href="Premi-Ottenibili">🎁 Premi ottenibili</a> &lt;-- sei qui
 ├── <a href="Guida-Tecnica-del-Server">⚙️ Guida tecnica server</a> 
 ├── <a href="Città">🏙️ Città</a>
-     └── <a href="https://github.com/TheGaBr0/MyVanilla/blob/main/costituzione.pdf">📄 Costituzione delle Città</a>
+     ├── <a href="https://github.com/TheGaBr0/MyVanilla/blob/main/costituzione.pdf">📄 Costituzione delle Città</a>
+     └── <a href="guerra_tra_città">⚔️ Guerra tra Città</a>
 └── <a href="MyVanilla's Brawl">⚔️ MyVanilla's Brawl</a>
 </pre>
 

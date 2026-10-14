@@ -7,7 +7,8 @@
 ├── <a href="Premi-Ottenibili">🎁 Premi ottenibili</a>
 ├── <a href="Guida-tecnica-del-server">⚙️ Guida tecnica server</a> 
 ├── <a href="Città">🏙️ Città</a>
-     └── <a href="https://github.com/TheGaBr0/MyVanilla/blob/main/costituzione.pdf">📄 Costituzione delle Città</a>
+     ├── <a href="https://github.com/TheGaBr0/MyVanilla/blob/main/costituzione.pdf">📄 Costituzione delle Città</a>
+     └── <a href="guerra_tra_città">⚔️ Guerra tra Città</a>
 └── <a href="MyVanilla's Brawl">⚔️ MyVanilla's Brawl</a>
 </pre>
 
