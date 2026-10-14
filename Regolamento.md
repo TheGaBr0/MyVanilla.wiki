@@ -2,6 +2,7 @@
 
 <pre>
 📁 Myvanilla Wiki  
+├── <a href="Guida‐prima‐volta">🌱 Guida prima volta</a>
 ├── <a href="Regolamento">📜 Regolamento</a> &lt;-- sei qui
 ├── <a href="Ruoli">🎖️ Ruoli</a> 
 ├── <a href="Premi-Ottenibili">🎁 Premi ottenibili</a>

@@ -1,3 +1,20 @@
+## Indice
+
+<pre>
+📁 Myvanilla Wiki  
+├── <a href="Guida‐prima‐volta">🌱 Guida prima volta</a> &lt;-- sei qui
+├── <a href="Regolamento">📜 Regolamento</a>
+├── <a href="Ruoli">🎖️ Ruoli</a>
+├── <a href="Premi-Ottenibili">🎁 Premi ottenibili</a>
+├── <a href="Guida-Tecnica-del-Server">⚙️ Guida tecnica server</a>
+├── <a href="Città">🏙️ Città</a>
+     ├── <a href="https://github.com/TheGaBr0/MyVanilla/blob/main/costituzione.pdf">📄 Costituzione delle Città</a>
+     └── <a href="guerra_tra_città">⚔️ Guerra tra Città</a>
+└── <a href="MyVanilla's Brawl">⚔️ MyVanilla's Brawl</a>
+</pre>
+
+---
+
 # 🌱 Guida alla prima volta
 
 ###### Non appena entrati vi comparirà il codice di condotta del server, il quale si consiglia vivamente di leggere per giocare con serenità e correttezza nei confronti degli altri.

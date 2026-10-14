@@ -2,6 +2,7 @@
 
 <pre>
 📁 Myvanilla Wiki  
+├── <a href="Guida‐prima‐volta">🌱 Guida prima volta</a>
 ├── <a href="Regolamento">📜 Regolamento</a>
 ├── <a href="Ruoli">🎖️ Ruoli</a>
 ├── <a href="Premi-Ottenibili">🎁 Premi ottenibili</a> &lt;-- sei qui
@@ -87,6 +88,7 @@ Tramite il comando è possibile visualizzare tre categorie di premi, navigabili 
 
 <pre>
 📁 Myvanilla Wiki  
+├── <a href="Guida‐prima‐volta">🌱 Guida prima volta</a>
 ├── <a href="Regolamento">📜 Regolamento</a>
 ├── <a href="Ruoli">🎖️ Ruoli</a>
 ├── <a href="Premi-Ottenibili">🎁 Premi ottenibili</a> &lt;-- sei qui
