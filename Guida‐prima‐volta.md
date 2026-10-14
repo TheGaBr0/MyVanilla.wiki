@@ -1,6 +1,6 @@
 ###### Non appena entrati vi comparirà il codice di condotta del server, il quale si consiglia vivamente di leggere per giocare con serenità e correttezza nei confronti degli altri.
 
-<img src="https://i.imgur.com/SnVVw6l.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/codice-di-condotta.gif" width="500" alt="Demo claim MyVanilla">
 
 ## Benvenuto nel server MyVanilla!
 
@@ -13,7 +13,7 @@
 
 *Il comando ***/rtp*** ti permette di teletrasportarti in una posizione casuale del mondo per poter iniziare la tua avventura, se hai già fatto questo passaggio vai al punto successivo!!*
 
-<img src="https://i.imgur.com/Q5oZtJD.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/rtp.gif" width="500" alt="Demo claim MyVanilla">
 
 ## Come funziona il claim?
 
@@ -21,7 +21,7 @@
 
 *Questo è il comando per il kit claim, se gia hai la pala d'oro prosegui al prossimo step.*
 
-<img src="https://i.imgur.com/zOPEs1R.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/kit-claim.gif" width="500" alt="Demo claim MyVanilla">
 
 
 ***Claimare con la pala d'oro.***
@@ -32,7 +32,7 @@
 
 
 
-<img src="https://i.imgur.com/XSo63BB.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/claim-pala-doro.gif" width="500" alt="Demo claim MyVanilla">
 
 ### **Nel nostro claim possiamo eseguire diversi comandi:**
 
@@ -41,29 +41,29 @@
 
 * **/delhome (nome dato alla home)** *- permette di cancellare la home che hai settato in precedenza.* ***Se non hai settato alcun nome alla tua home il comando da digitare è /delhome home.***
 
-<img src="https://i.imgur.com/bfynpgu.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/sethome.gif" width="500" alt="Demo claim MyVanilla">
 
 * **/trust (nome player)** *- permette di dare a player a tua scelta la possibilità di interagire con il proprio claim (aprire casse, accedere a porte, rompere e piazzare blocchi ecc...)*
 
-<img src="https://i.imgur.com/XfxHXom.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/trust.gif" width="500" alt="Demo claim MyVanilla">
 
 * **/untrust (nome player)** *- questo comando invece fa l'opposto, toglie tutti i poteri del player selezionato all'interno del claim.*
 
-<img src="https://i.imgur.com/CxO8Cee.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/untrust.gif" width="500" alt="Demo claim MyVanilla">
 
 * **/accesstrust (nome player)** *- Dai la possibilità ad un player a tua scelta di poter interagire solo con blocchi non aventi un inventario (con porte, botole ecc...).*
 
-<img src="https://i.imgur.com/23m3YiP.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/accesstrust.gif" width="500" alt="Demo claim MyVanilla">
 
 
 * **/containertrust (nome player)** *- Dai la possibilità ad un player a tua scelta di interagire con blocchi aventi e non un inventario (porte, botole, fornaci, casse incuduni ecc...).*
 
-<img src="https://i.imgur.com/SpLBqYW.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/containertrust.gif" width="500" alt="Demo claim MyVanilla">
 
 
 * **/permissiontrust (nome player)** - ***Questo comando e molto pericoloso.*** *In poche parole da il permesso di gestire il vostro claim ad un altra persona (oltre voi), di conseguenza controlla a chi dare il trust e non, decide chi bannare dal claim oppure se abbandonarlo o meno. ***Fate molta attenzione a chi lo date***.*
 
-<img src="https://i.imgur.com/obV1drg.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/permissiontrust.gif" width="500" alt="Demo claim MyVanilla">
 
 
 * **/subdivideclaim** *- Questo comando viene usato solitamente nelle città, permette di suddividere il nostro claim in piu zone da assegnare ad altri player tramite il comando* **/trust (nome player)** *all'interno del rispettivo subclaim.*
@@ -71,7 +71,7 @@
 ### ***Importante da fare appena si finisce di suddividere il claim eseguire il comando /modebasic***
 
 
-<img src="https://i.imgur.com/jBbo5Wm.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/subdivideclaims.gif" width="500" alt="Demo claim MyVanilla">
 
 * **/abandonclaim** *- Con questo comando hai la possibilità di eliminare il claim di tua proprietà in cui ti trovi, dopo aver digitato il comando puoi confermare o la cancellazione di quel claim tramite una GUI.*
 
@@ -79,39 +79,47 @@
 
 * **/gd claim greeting** *- ci permette di far apparire un messaggio "notifica" in chat per il giocatore che sta entrando nel claim, come nell'esempio qua sotto:*
 
-<img src="https://i.imgur.com/9sXRYt1.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/gd-claim-greeting.gif" width="500" alt="Demo claim MyVanilla">
 
 * **/gd claim farewell** *- ci permette di far apparire un messaggio "notifica" in chat per il giocatore che esce dalla nostra area di claim, come nell'esempio qua sotto:*
 
-<img src="https://i.imgur.com/q36o9G0.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/gd-claim-farewell.gif" width="500" alt="Demo claim MyVanilla">
 
 * **/gd claim contract (vaolore numerico)** o anche **/contractclaim (valore numerico)** *- permette di rimpicciolire il claim nella direzione in cui state puntando con la visuale, inserendo un valore numerico, che sarà la lunghezza di quanto sarà ristretto.*
 
-<img src="https://i.imgur.com/mDOJoWk.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/gd-claim-contract.gif" width="500" alt="Demo claim MyVanilla">
 
 * **/gd claim expand (valore numerico)**  o anche **/expandclaim (valore numerico)** *- permette di ingrandire il claim nella nella direzione in cui stiamo puntando con la visuale, inserendo un valore numerico, che sarà la lunghezza di quanto sarà espanso.*
 
-<img src="https://i.imgur.com/KPE5Vdv.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/gd-claim-expand.gif" width="500" alt="Demo claim MyVanilla">
 
 * **/gd claim displayname (nome da assegnare al claim)** *- permette di assegnare un nome al proprio claim.*
 
-<img src="https://i.imgur.com/rhbgTFL.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/gd-claim-displayname.gif" width="500" alt="Demo claim MyVanilla">
 
 * **/gd** *- con questo comando si apre quello che è effettivamente il pannello di controllo del claim. Girando tra le varie pagine potete vedere tutto ciò che riguarda il claim e che abbiamo fatto precedentemente con i comandi (i vari player con i loro permessi, nome del claim, i comandi disponibili ecc...).*
 
-<img src="https://i.imgur.com/4s1gZnp.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/gd.gif" width="500" alt="Demo claim MyVanilla">
 
 
 * **/banfromclaim** *- questo comando permette di bannare qualcuno dal proprio claim. In automatico non potrà piu avvicinarsi ad esso a meno che non lo sbanniate voi con il comando /unbanfromclaim (nome player).*
 
-<img src="https://i.imgur.com/O7UUcNL.gif" width="500" alt="Demo claim MyVanilla">
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/banfromclaim.gif" width="500" alt="Demo claim MyVanilla">
 
 * **/tpaccept** *- permette di accettare il tp da parte di un player. Per rifiutare usare /tpdeny.*
 
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/tpaccept.gif" width="500" alt="Demo claim MyVanilla">
+
 * **/tpa (nome player)** *- serve per chiedere il tp a qualcuno.*
+
+* **/msg (nome player) (messaggio)** *- permette di inviare un messaggio privato a un player.*
+
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/msg.gif" width="500" alt="Demo claim MyVanilla">
 
 
 * **/bed** *- permette di tornare all'ultimo letto in cui hai dormito.*
+
+<img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/bed.gif" width="500" alt="Demo claim MyVanilla">
 
 
 ## Il segreto per un claim perfetto!
