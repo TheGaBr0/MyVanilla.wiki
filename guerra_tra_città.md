@@ -105,4 +105,4 @@ Chi ha contribuito al punteggio di una città ma non ne è più cittadino al ter
 ---
 
 ## Ripetibilità
-Le due città che hanno appena concluso una guerra **non potranno sfidarsi di nuovo per un periodo di cooldown** (di default 7 giorni, configurabile dal server). Ogni altra coppia di città resta libera di dichiarare guerra da subito.
+Le due città che hanno appena concluso una guerra **non potranno sfidarsi di nuovo per un periodo di cooldown** di 7 giorni. Ogni altra coppia di città resta libera di dichiarare guerra da subito.
