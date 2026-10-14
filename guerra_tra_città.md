@@ -66,7 +66,7 @@ All'avvio dell'evento, la **Reliquia** compare a caso in uno dei **4 altari**, p
 - È **tracciabile in ogni momento** tramite una bussola speciale: tutti sanno sempre dove si trova, anche se è nell'inventario di qualcuno
 - Chi la porta ha automaticamente **il PvP attivo**
 - **Non è possibile teletrasportarsi tramite comandi** mentre la si possiede (niente /home, /tpa, warp, ecc.)
-- Ad intervalli **casuali** (tra le 2 ore e mezza e le 3 ore e mezza, ridisegnati ogni volta: non è un intervallo fisso) la Reliquia viene **tolta dall'inventario** del portatore e **riposizionata a caso** in uno dei 4 altari
+ **riposizionata a caso** in uno dei 4 altari (anche se si trova nell'inventario di qualcuno)
 
 ---
 
