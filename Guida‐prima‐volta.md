@@ -205,6 +205,8 @@
 
 **/gd** *- con questo comando si apre quello che è effettivamente il pannello di controllo del claim. Girando tra le varie pagine potete vedere tutto ciò che riguarda il claim e che abbiamo fatto precedentemente con i comandi (i vari player con i loro permessi, nome del claim, i comandi disponibili ecc...).*
 
+> ⚠️ **/gd può essere eseguito solo se ci si trova all'interno del claim.**
+
 <img src="https://raw.githubusercontent.com/TheGaBr0/MyVanilla/main/gif/gd.gif" width="500" alt="Dimostrazione gd">
 
 [↑ Torna all'indice](#indice-rapido)
