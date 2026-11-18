@@ -129,33 +129,19 @@ Il credito viene assegnato automaticamente ogni **lunedì**, a patto che il gioc
 
 ### Come funziona
 
-Il sistema della fly temporanea funziona in due fasi:
+Con `/flycredit <minuti>` riservi i minuti che vuoi usare e **il volo si attiva subito**. Il resto del credito rimane disponibile.
 
-1. Con `/flycredit <minuti>` scegli quanti minuti del tuo credito vuoi utilizzare.
-2. Una volta confermato, ottieni il permesso di usare `/claimfly` per il tempo selezionato.
-
-Esempio:
-- `/flycredit 30` → sblocca l'uso di `/claimfly` per 30 minuti.
-
-> ⏳ Il timer parte immediatamente dopo l'uso di `/flycredit` e continua a scorrere anche se vai offline.
-
-Durante il tempo scelto puoi attivare o disattivare liberamente il volo con `/claimfly`.
-
----
+> ⏳ Il timer non si ferma mai, nemmeno se vai offline, e il tempo non usato **non viene restituito**.
 
 #### Comandi
 
-- `/flycreditinfo` — mostra il credito di volo disponibile
-- `/flycredit <minuti>` — consuma parte del credito e abilita `/claimfly` per quel tempo
-- `/claimfly` — attiva/disattiva il volo finché il tempo acquistato è ancora attivo
-
----
+- `/flycredit <minuti>`: riserva i minuti e attiva il volo
+- `/flycredit info`: mostra il credito disponibile
+- `/flycredit give <giocatore> <minuti>`: regala minuti a un altro giocatore
 
 #### Dove puoi volare
 
-Puoi usare il volo:
 - nei tuoi claim personali
 - nei claim dove sei trustato come **builder** o **manager**
-
 
 
