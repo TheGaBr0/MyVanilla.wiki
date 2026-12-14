@@ -124,11 +124,3 @@ La violazione di qualsiasi norma è punibile anche a posteriori, sulla base di t
 ## Art. 16 — Farming del tempo di gioco (Playtime)
 
 È vietato accumulare tempo di gioco (“playtime farming”) mediante l’utilizzo di programmi, mod o qualsiasi altro sistema che automatizzi i movimenti del client al fine di eludere il rilevamento dello stato di inattività (AFK).
-
----
-
-## Art. 17 — Creazioni dei giocatori all'interno del server
-
-Tutte le creazioni realizzate all'interno di Myvanilla entrano a far parte del patrimonio del server. Lo Staff può conservarle, modificarle, spostarle, copiarle o eliminarle liberamente, senza che il creatore possa avanzare pretese al riguardo.
-
-È vietato copiare integralmente o riprodurre in modo sostanziale le creazioni di altri giocatori senza il loro consenso. Lo Staff si riserva di sanzionare tali comportamenti, valutandone le circostanze e le eventuali finalità provocatorie o moleste.
